@@ -1,0 +1,27 @@
+.form-group {
+    margin-bottom: 14px;
+}
+
+.form-group label,
+.label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+.form button {
+    width: 100%;
+}
